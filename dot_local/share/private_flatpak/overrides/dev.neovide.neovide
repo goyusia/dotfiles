@@ -1,0 +1,7 @@
+[Context]
+filesystems=/home/goyusia/.config/nvim;
+unset-environment=XDG_CONFIG_HOME;
+
+[Environment]
+XDG_CONFIG_HOME=
+NVIM_APPNAME=nvim
