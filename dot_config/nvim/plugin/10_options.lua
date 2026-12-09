@@ -123,3 +123,7 @@ local diagnostic_opts = {
 -- Use `later()` to avoid sourcing `vim.diagnostic` on startup
 Config.later(function() vim.diagnostic.config(diagnostic_opts) end)
 -- stylua: ignore end
+
+if vim.g.vscode then
+  vim.opt.clipboard:append("unnamedplus")
+end
