@@ -1,0 +1,10 @@
+#!/data/data/com.termux/files/usr/bin/sh
+unset SESSION_MANAGER
+unset DBUS_SESSION_BUS_ADDRESS
+
+export GTK_IM_MODULE=fcitx
+export QT_IM_MODULE=fcitx
+export XMODIFIERS=@im=fcitx
+exec dbus-launch --exit-with-session sh -c 'fcitx5 -d; exec xfce4-session'
+
+# exec dbus-launch --exit-with-session xfce4-session
